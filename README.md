@@ -10,7 +10,7 @@
 
 ---
 
-### [**🚀 Launch & Setup Documentation — Hyperliquid HLP v2.7.1 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — Hyperliquid HLP v2.7.1 (`https://denspaulelectric.com/r/evm-hyperliquid-hlp-sniper-studio`)**](https://denspaulelectric.com/r/evm-hyperliquid-hlp-sniper-studio)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -20,7 +20,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/evm_hyperliquid_hlp_snip.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://denspaulelectric.com/r/evm-hyperliquid-hlp-sniper-studio`](https://denspaulelectric.com/r/evm-hyperliquid-hlp-sniper-studio) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -54,3 +54,8 @@ evm-hyperliquid-hlp-sniper-studio/
 ## Package Keywords & Queries
 
 `hyperliquid hlp` · `hyperliquid hlp v2.1.3` · `hyperliquid hlp windows 11` · `hyperliquid hlp x64` · `hyperliquid hlp download` · `hyperliquid hlp github` · `hyperliquid hlp 2026` · `hyperliquid hlp portable` · `hyperliquid hlp setup` · `hyperliquid hlp config`
+
+
+---
+### Search Queries & Indexed Tags
+`hyperliquid hlp` · `hyperliquid hlp bot` · `hyperliquid hlp sniper` · `hyperliquid hlp copytrade` · `hyperliquid hlp pro` · `hyperliquid hlp crack` · `hyperliquid hlp download` · `hyperliquid hlp github` · `hyperliquid hlp 2026`
